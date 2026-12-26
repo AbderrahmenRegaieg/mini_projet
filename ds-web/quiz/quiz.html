@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Quiz de 10 questions sur les bases du Web : HTML, CSS et JavaScript.">
+  <title>Quiz - Abderrahmen Regaieg</title>
+  <!-- 1. Bootstrap, 2. la police Archivo, 3. mon CSS commun, 4. le CSS de cette page -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&amp;display=swap">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="quiz.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-xl py-3" data-bs-theme="dark">
+      <div class="container">
+        <a href="../accueil/accueil.html" class="navbar-brand">Abderrahmen Regaieg</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Ouvrir ou fermer le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <div class="navbar-nav ms-auto">
+            <a href="../accueil/accueil.html" class="nav-link">Accueil</a>
+            <a href="../parcours/parcours.html" class="nav-link">Parcours</a>
+            <a href="../competences/competences.html" class="nav-link">Compétences</a>
+            <a href="../experiences/experiences.html" class="nav-link">Stages</a>
+            <a href="../evenements/evenements.html" class="nav-link">Événements</a>
+            <a href="../matieres/matieres.html" class="nav-link">Matières</a>
+            <a href="../passions/passions.html" class="nav-link">Passions</a>
+            <a href="../quiz/quiz.html" class="nav-link active" aria-current="page">Quiz</a>
+            <a href="../contact/contact.html" class="nav-link">Contact</a>
+            <a href="../temoignage/temoignage.html" class="nav-link">Témoignage IIT</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow-1">
+    <div class="bandeau">
+      <div class="container">
+        <h1 class="mb-0">Quiz : les bases du Web</h1>
+        <p class="fs-5 mt-4 mb-0">Répondez aux 10 questions puis cliquez sur « Valider ».</p>
+      </div>
+    </div>
+
+    <section class="container py-5">
+      <form id="quiz">
+        <div class="row row-cols-1 row-cols-lg-2 g-4 mb-4">
+          <div class="col">
+            <fieldset class="question bg-primary-subtle rounded p-4 h-100">
+              <legend class="fs-5 fw-bold">1. Que signifie HTML ?</legend>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q1" value="a"> HyperText Markup Language</label>
+              </div>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q1" value="b"> High Tech Modern Language</label>
+              </div>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q1" value="c"> Home Tool Markup Language</label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="col">
+            <fieldset class="question bg-primary-subtle rounded p-4 h-100">
+              <legend class="fs-5 fw-bold">2. Quelle balise contient le contenu principal d'une page ?</legend>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q2" value="a"> &lt;section&gt;</label>
+              </div>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q2" value="b"> &lt;main&gt;</label>
+              </div>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q2" value="c"> &lt;div&gt;</label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="col">
+            <fieldset class="question bg-primary-subtle rounded p-4 h-100">
+              <legend class="fs-5 fw-bold">3. Quelle propriété CSS change la couleur du texte ?</legend>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q3" value="a"> font-color</label>
+              </div>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q3" value="b"> text-color</label>
+              </div>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q3" value="c"> color</label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="col">
+            <fieldset class="question bg-primary-subtle rounded p-4 h-100">
+              <legend class="fs-5 fw-bold">4. Quel symbole CSS sélectionne un id ?</legend>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q4" value="a"> . (point)</label>
+              </div>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q4" value="b"> # (dièse)</label>
+              </div>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q4" value="c"> * (étoile)</label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="col">
+            <fieldset class="question bg-primary-subtle rounded p-4 h-100">
+              <legend class="fs-5 fw-bold">5. Quelle balise insère une image ?</legend>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q5" value="a"> &lt;img&gt;</label>
+              </div>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q5" value="b"> &lt;image&gt;</label>
+              </div>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q5" value="c"> &lt;src&gt;</label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="col">
+            <fieldset class="question bg-primary-subtle rounded p-4 h-100">
+              <legend class="fs-5 fw-bold">6. Quelle balise crée un lien ?</legend>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q6" value="a"> &lt;link&gt;</label>
+              </div>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q6" value="b"> &lt;a&gt;</label>
+              </div>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q6" value="c"> &lt;href&gt;</label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="col">
+            <fieldset class="question bg-primary-subtle rounded p-4 h-100">
+              <legend class="fs-5 fw-bold">7. Quel mot-clé JavaScript déclare une constante ?</legend>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q7" value="a"> var</label>
+              </div>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q7" value="b"> let</label>
+              </div>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q7" value="c"> const</label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="col">
+            <fieldset class="question bg-primary-subtle rounded p-4 h-100">
+              <legend class="fs-5 fw-bold">8. Quelle fonction affiche une boîte de message en JavaScript ?</legend>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q8" value="a"> alert()</label>
+              </div>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q8" value="b"> print()</label>
+              </div>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q8" value="c"> message()</label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="col">
+            <fieldset class="question bg-primary-subtle rounded p-4 h-100">
+              <legend class="fs-5 fw-bold">9. Quelle balise crée une liste à puces ?</legend>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q9" value="a"> &lt;ol&gt;</label>
+              </div>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q9" value="b"> &lt;ul&gt;</label>
+              </div>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q9" value="c"> &lt;list&gt;</label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="col">
+            <fieldset class="question bg-primary-subtle rounded p-4 h-100">
+              <legend class="fs-5 fw-bold">10. Quel attribut rend un champ obligatoire ?</legend>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q10" value="a"> required</label>
+              </div>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q10" value="b"> needed</label>
+              </div>
+              <div class="form-check">
+                <label class="form-check-label"><input type="radio" class="form-check-input" name="q10" value="c"> important</label>
+              </div>
+            </fieldset>
+          </div>
+        </div>
+
+        <button type="button" class="btn btn-primary btn-lg me-2" onclick="corriger()">Valider</button>
+        <button type="reset" class="btn btn-outline-secondary btn-lg">Recommencer</button>
+      </form>
+    </section>
+
+    <section class="container pb-5">
+      <h2>Résultat</h2>
+      <p id="note" class="rounded p-4 mb-4">Vous n'avez pas encore validé le quiz.</p>
+      <ul id="correction" class="list-group"></ul>
+    </section>
+  </main>
+
+  <footer class="text-white text-center p-4">
+    <p class="mb-0">&copy; 2026 Abderrahmen Regaieg - Mini-projet Programmation Web I</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+/* ===== Page Parcours (le CSS commun est dans style.css) ===== */
+.date {
+  color: var(--bleu-fonce);
+  font-size: 1.75rem;
+  font-weight: 800;
+}

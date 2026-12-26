@@ -1,0 +1,8 @@
+/* ===== Page Stages (le CSS commun est dans style.css) ===== */
+.stage dl {
+  max-width: 850px;
+}
+
+.stage dt {
+  color: var(--bleu-fonce);
+}

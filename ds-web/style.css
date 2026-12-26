@@ -1,0 +1,113 @@
+/* ===== CSS commun à toutes les pages =====
+   Chargé après Bootstrap, pour le personnaliser. */
+
+:root {
+  /* Mes couleurs */
+  --nuit: #0b1a48;
+  --bleu-fonce: #1e3a8a;
+  --bleu-pale: #eaf0fc;
+  --jaune: #ffd54a;
+
+  /* Variables de Bootstrap que je remplace par les miennes */
+  --bs-primary-rgb: 30, 58, 138;
+  --bs-primary-bg-subtle: var(--bleu-pale);
+  --bs-body-color: #16213f;
+  --bs-border-color: #d3dcef;
+  --bs-font-sans-serif: "Archivo", Arial, sans-serif;
+}
+
+/* ----- Titres ----- */
+h1, h2, h3, .h3, .h4, .h5, .navbar-brand, .chiffre {
+  font-weight: 800;
+  font-stretch: 125%; /* version large de la police Archivo */
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3.75rem); /* grandit avec l'écran */
+  line-height: 1.05;
+}
+
+h2 {
+  margin-bottom: 1.5rem;
+}
+
+/* ----- Menu ----- */
+.navbar {
+  background-color: var(--nuit);
+}
+
+.navbar-brand {
+  font-size: 1.05rem;
+}
+
+.navbar .nav-link {
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.navbar .nav-link:hover, .navbar .nav-link:focus {
+  color: var(--jaune);
+}
+
+.navbar .nav-link.active {
+  color: var(--jaune);
+  font-weight: 700;
+}
+
+/* ----- Bandeau du titre, en haut de chaque page ----- */
+.bandeau {
+  background-color: var(--nuit);
+  color: white;
+  padding: 4.5rem 0;
+}
+
+.chiffre {
+  color: var(--jaune);
+  font-size: 3rem;
+  line-height: 1;
+}
+
+/* ----- Boutons et champs ----- */
+.btn {
+  font-weight: 700;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--bleu-fonce);
+  --bs-btn-border-color: var(--bleu-fonce);
+  --bs-btn-hover-bg: var(--nuit);
+  --bs-btn-hover-border-color: var(--nuit);
+  --bs-btn-active-bg: var(--nuit);
+  --bs-btn-active-border-color: var(--nuit);
+}
+
+.btn-warning {
+  --bs-btn-color: var(--nuit);
+  --bs-btn-bg: var(--jaune);
+  --bs-btn-border-color: var(--jaune);
+  --bs-btn-hover-color: var(--nuit);
+  --bs-btn-hover-bg: white;
+  --bs-btn-hover-border-color: white;
+  --bs-btn-active-color: var(--nuit);
+  --bs-btn-active-bg: white;
+  --bs-btn-active-border-color: white;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--bleu-fonce);
+  box-shadow: 0 0 0 4px var(--bleu-pale);
+}
+
+/* Contour visible quand on navigue au clavier */
+a:focus-visible, .btn:focus-visible {
+  outline: 3px solid var(--jaune);
+  outline-offset: 3px;
+}
+
+/* ----- Pied de page ----- */
+footer {
+  background-color: var(--nuit);
+}

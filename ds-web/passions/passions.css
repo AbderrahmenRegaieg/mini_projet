@@ -1,0 +1,41 @@
+/* ===== Page Passions (le CSS commun est dans style.css) ===== */
+.passion {
+  height: 340px;
+  position: relative;
+  overflow: hidden;
+}
+
+.passion img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* remplit le cadre sans déformer la photo */
+  transition: transform 0.5s;
+}
+
+.passion:hover img {
+  transform: scale(1.05);
+}
+
+/* La légende est posée sur la photo, sur un dégradé foncé pour rester lisible */
+.passion figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 4rem 1.5rem 1.25rem;
+  background: linear-gradient(transparent, var(--nuit));
+  color: white;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.qualites {
+  column-gap: 2.5rem;
+  row-gap: 0.5rem;
+}
+
+.qualites li {
+  color: var(--bleu-fonce);
+  font-size: clamp(1.4rem, 3vw, 2.1rem);
+  font-weight: 700;
+}
